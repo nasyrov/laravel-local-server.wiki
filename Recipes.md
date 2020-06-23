@@ -16,7 +16,7 @@ services:
     networks:
       - default
     healthcheck:
-      test: pg_isready -U spinupwp-api
+      test: pg_isready -U laravel
     labels:
       traefik.enable: false
 ```
